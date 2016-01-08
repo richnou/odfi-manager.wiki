@@ -5,9 +5,12 @@ The Manager can then produce an environment configuration for all the modules, a
 
 ## Getting Started
 
-    Test
+To start using the package manager, follow the steps:
 
-    
+- Install system packages
+- Clone the manager
+- Make it available on your path if required
+
 ### Requirements
 To install the package manager, you will need: 
 
@@ -29,10 +32,25 @@ To install the package manager, first clone the sofware:
 
 A few other TCL modules are required for the basic operation, but they will be cloned by the tool if not already present
 
+To test functionality, you can list the modules present in the default configuration:
+
+    odfi-manager/bin/odfi --info
+
+Note that you do not need to add the _bin/_ folder to your path, this will be done when you load the environment.
+
+
 ### Load the environment
 
 Now, every time you need to use the modules installed in the manager, you can source a bash script:
 
-  source odfi-manager/setup.linux.bash
+    source odfi-manager/setup.linux.bash (adapt the path to the setup.linux.bash depending on your current working folder)
 
+If you want to see the modifications made to the environment, or if you think an error might have occurred during environment loading, use the following commmand:
 
+    odfi-manager/setup.linux.bash --debug
+
+### Daily Usage
+
+To use ODFI on a daily basis, you can load the setup script every time you open a bash console, or add the source command to your bashrc/bash_profile.
+
+Please beware that some installed modules might modify your environment quite strongly and disturb other applications.
