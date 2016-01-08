@@ -9,6 +9,7 @@ To start using the package manager, follow the steps:
 
 - Install system packages
 - Clone the manager
+- Load the environment in your console
 - Make it available on your path if required
 
 ### Requirements
