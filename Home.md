@@ -10,12 +10,12 @@ To install the package manager, you will need:
 
 - TCL 8.5 at least, and the itcl extension
 
-  apt-get install tcl8.5
-  apt-get install itcl3
+      apt-get install tcl8.5
+      apt-get install itcl3
 
 - GIT
 
-  apt-get install git
+      apt-get install git
 
 ### Installation
 
