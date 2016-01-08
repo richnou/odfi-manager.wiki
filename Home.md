@@ -12,9 +12,11 @@ To start using the package manager, follow the steps:
 - Make it available on your path if required
 
 ### Requirements
+
 To install the package manager, you will need: 
 
-- TCL 8.5 at least, and the itcl extension    
+- TCL 8.5 at least
+- The itcl extension    
 - GIT
 
 On Debian/Ubuntu:
