@@ -57,3 +57,17 @@ If you want to see the modifications made to the environment, or if you think an
 To use ODFI on a daily basis, you can load the setup script every time you open a bash console, or add the source command to your bashrc/bash_profile.
 
 Please beware that some installed modules might modify your environment quite strongly and disturb other applications.
+
+## Module Installation
+
+See module documentation
+
+## Update Modules
+
+For the moment, the manager relies on GIT for updates.
+Calling the manager with the --update switch will update the manager usign git, and do the same for all modules:
+
+    odfi --update
+
+
+
