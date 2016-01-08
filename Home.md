@@ -5,17 +5,21 @@ The Manager can then produce an environment configuration for all the modules, a
 
 ## Getting Started
 
+    Test
+
+    
 ### Requirements
 To install the package manager, you will need: 
 
-- TCL 8.5 at least, and the itcl extension
-
-      apt-get install tcl8.5
-      apt-get install itcl3
-
+- TCL 8.5 at least, and the itcl extension    
 - GIT
 
-      apt-get install git
+On Debian/Ubuntu:
+
+    apt-get install tcl8.5
+    apt-get install itcl3
+    apt-get install git
+    
 
 ### Installation
 
